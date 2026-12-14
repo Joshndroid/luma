@@ -3,10 +3,8 @@
 # Pixel 8 (shiba), Pixel 8 Pro (husky), Pixel 8a (akita).
 # A device on this SoC sets `soc = "google/zuma"` and only declares what differs.
 #
-# zuma shares its clock, power-domain and interrupt layout with zumapro
-# (Tensor G4, Pixel 9), so the kernel branch starts from Luma's zumapro tree
-# and arch/arm64/boot/dts/exynos/google/zuma.dtsi includes zumapro.dtsi,
-# overriding only what differs (9 CPUs, reserved memory, PMU, watchdogs).
+# The SoC is described by arch/arm64/boot/dts/exynos/google/zuma.dtsi on the
+# kernel's zuma branch.
 schema = 1
 vendor = "google"
 family = "zuma"
